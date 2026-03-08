@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Installer / cache
+.pip/
+pip-wheel-metadata/
+.python-version
+poetry.lock
+Pipfile.lock
+poetry.toml
+
+# Build artifacts
+build/
+dist/
+release/
+*.spec
+
+# macOS / Linux temp
+.DS_Store
+
+# Logs
+*.log
+
+# Editor / OS
+.idea/
+.vscode/
+*.swp
+*~
+
+# Runtime artifacts
+*.pid
+*.tmp
